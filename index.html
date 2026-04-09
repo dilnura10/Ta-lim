@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilnura Academy - Ta'lim platformasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <span class="logo-icon">🎓</span>
+                    <h1>Dilnura Academy</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link active">Bosh sahifa</a>
+                    <a href="#courses" class="nav-link">Kurslar</a>
+                    <a href="#about" class="nav-link">Biz haqimizda</a>
+                    <a href="#contact" class="nav-link">Aloqa</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="btn btn-outline">Kirish</button>
+                    <button class="btn btn-primary">Ro'yxatdan o'tish</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🏆 O'zbekistondagi eng yaxshi ta'lim platformasi</span>
+                <h2 class="hero-title">Kelajagingizni <span class="highlight">bilim</span> bilan quring</h2>
+                <p class="hero-text">Eng yaxshi ustozlardan onlayn ta'lim oling. 50+ kurs, 1000+ talaba, zamonaviy o'qitish metodi.</p>
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-primary btn-lg">Kurslarni ko'rish</a>
+                    <a href="#about" class="btn btn-outline btn-lg">Batafsil ma'lumot</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Kurslar</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5000+</span>
+                        <span class="stat-label">Talabalar</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Ustozlar</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Natijalar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mashhur Kurslar</h2>
+                <p class="section-subtitle">Eng ko'p talabga ega kurslarimiz</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <span class="course-badge popular">Ommabop</span>
+                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop" alt="Dasturlash">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Boshlang'ich</span>
+                            <span class="course-rating">⭐ 4.9 (250)</span>
+                        </div>
+                        <h3 class="course-title">Web Dasturlash</h3>
+                        <p class="course-desc">HTML, CSS, JavaScript va React ni o'rganing</p>
+                        <div class="course-info">
+                            <span>📚 24 dars</span>
+                            <span>⏰ 48 soat</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-price">450,000 so'm</span>
+                            <button class="btn btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400&h=250&fit=crop" alt="Python">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">O'rta</span>
+                            <span class="course-rating">⭐ 4.8 (180)</span>
+                        </div>
+                        <h3 class="course-title">Python Dasturlash</h3>
+                        <p class="course-desc">Python tilini chuqur o'rganing</p>
+                        <div class="course-info">
+                            <span>📚 32 dars</span>
+                            <span>⏰ 64 soat</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-price">550,000 so'm</span>
+                            <button class="btn btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <span class="course-badge new">Yangi</span>
+                        <img src="https://images.unsplash.com/photo-1551288049-bebdb4daafbc?w=400&h=250&fit=crop" alt="Data Science">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Yuqori</span>
+                            <span class="course-rating">⭐ 5.0 (90)</span>
+                        </div>
+                        <h3 class="course-title">Data Science</h3>
+                        <p class="course-desc">Ma'lumotlarni tahlil qilish va vizualizatsiya</p>
+                        <div class="course-info">
+                            <span>📚 40 dars</span>
+                            <span>⏰ 80 soat</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-price">750,000 so'm</span>
+                            <button class="btn btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&h=250&fit=crop" alt="Marketing">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Boshlang'ich</span>
+                            <span class="course-rating">⭐ 4.7 (320)</span>
+                        </div>
+                        <h3 class="course-title">Digital Marketing</h3>
+                        <p class="course-desc">SMM, SEO va reklama strategiyalari</p>
+                        <div class="course-info">
+                            <span>📚 20 dars</span>
+                            <span>⏰ 40 soat</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-price">350,000 so'm</span>
+                            <button class="btn btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <span class="course-badge sale">Chegirma</span>
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=250&fit=crop" alt="Ingliz tili">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Barcha darajalar</span>
+                            <span class="course-rating">⭐ 4.9 (500)</span>
+                        </div>
+                        <h3 class="course-title">Ingliz Tili</h3>
+                        <p class="course-desc">Umumiy va biznes ingliz tili</p>
+                        <div class="course-info">
+                            <span>📚 36 dars</span>
+                            <span>⏰ 72 soat</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-price"><span class="old-price">500,000</span> 350,000 so'm</span>
+                            <button class="btn btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=250&fit=crop" alt="Dizayn">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Boshlang'ich</span>
+                            <span class="course-rating">⭐ 4.8 (150)</span>
+                        </div>
+                        <h3 class="course-title">Grafik Dizayn</h3>
+                        <p class="course-desc">Adobe Photoshop va Illustrator</p>
+                        <div class="course-info">
+                            <span>📚 28 dars</span>
+                            <span>⏰ 56 soat</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-price">420,000 so'm</span>
+                            <button class="btn btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nega bizning platforma?</h2>
+                <p class="section-subtitle">Bizning afzalliklarimiz</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎥</div>
+                    <h3>Video darsliklar</h3>
+                    <p>Yuqori sifatli video darsliklar istalgan vaqtda ko'rish imkoniyati</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Amaliy loyihalar</h3>
+                    <p>Har bir kursda amaliy loyihalar bilan mustahkamlash</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏅</div>
+                    <h3>Sertifikat</h3>
+                    <p>Kursni muvaffaqiyatli tugatganlarga sertifikat beriladi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Ustoiz qo'llab-quvvatlash</h3>
+                    <p>Har doim savollaringizga javob berishga tayyor ustozlar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Hozir boshlang!</h2>
+                <p>Birinchi kursingizni bepul o'ling</p>
+                <button class="btn btn-white btn-lg">Ro'yxatdan o'tish</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Biz bilan bog'laning</h2>
+                    <p>Har qanday savol bo'yicha biz bilan bog'laning</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span>📍</span>
+                            <span>Toshkent, Mirobod tumani</span>
+                        </div>
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <span>+998 90 123-45-67</span>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span>
+                            <span>info@dilnuraacademy.uz</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="email" placeholder="Email manzilingiz" required>
+                    <textarea placeholder="Xabar matni" rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <span class="logo-icon">🎓</span>
+                        <h1>Dilnura Academy</h1>
+                    </div>
+                    <p>Kelajagingizni bilim bilan quring. Biz sizga yordam beramiz.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="#home">Bosh sahifa</a></li>
+                        <li><a href="#courses">Kurslar</a></li>
+                        <li><a href="#about">Biz haqimizda</a></li>
+                        <li><a href="#contact">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kurslar</h4>
+                    <ul>
+                        <li><a href="#">Web Dasturlash</a></li>
+                        <li><a href="#">Python</a></li>
+                        <li><a href="#">Data Science</a></li>
+                        <li><a href="#">Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ijtimoiy tarmoqlar</h4>
+                    <div class="social">
+                        <a href="#">Telegram</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dilnura Academy. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
